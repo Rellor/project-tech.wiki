@@ -29,3 +29,4 @@ Voor welke doelgroep zal deze app zijn?
 - equipment/level filter
 - Communicatie
 - vote system 
+
