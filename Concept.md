@@ -30,3 +30,12 @@ Voor welke doelgroep zal deze app zijn?
 - Communicatie
 - vote system 
 
+![Home 1](https://github.com/Rellor/project-tech/blob/main/assets/Home.png)
+![Home 2](https://github.com/Rellor/project-tech/blob/main/assets/Home%202.png)
+![Gear 1](https://github.com/Rellor/project-tech/blob/main/assets/Gear.png)
+![Gear 2](https://github.com/Rellor/project-tech/blob/main/assets/Gear%20%E2%80%93%201.png)
+![Match](https://github.com/Rellor/project-tech/blob/main/assets/Match.png)
+![Filter](https://github.com/Rellor/project-tech/blob/main/assets/Filter.png)
+![Matching](https://github.com/Rellor/project-tech/blob/main/assets/Matching.png)
+![Match found](https://github.com/Rellor/project-tech/blob/main/assets/Filter%20%E2%80%93%201.png)
+![Chat](https://github.com/Rellor/project-tech/blob/main/assets/Filter%20%E2%80%93%202.png)
