@@ -34,7 +34,7 @@ for (let entry of JOURNAL) {
   console.log(`${entry.events.length} events.`);
 }
 
-###**Hoofdstuk 13**
+### **Hoofdstuk 13**
 
 In 1980 waren computers op verschillende plekken gecombineerd om het internet te maken. De manier hoe die computers op het internet communiceren heet een network protocol. Die zijn er voor mails, het delen van files en zelfs voor het besturen van computers met malware. 
 
