@@ -1,4 +1,4 @@
-Hoofdstuk 4
+### **Hoofdstuk 4**
 
 Een Array is een datavolgorde. Hiermee kan je verschillende dingen in een volgorde zetten!
 Een Array ziet er zo uit:
@@ -33,7 +33,8 @@ Loop Array:
 for (let entry of JOURNAL) {
   console.log(`${entry.events.length} events.`);
 }
-Hoofdstuk 13
+
+**### Hoofdstuk 13**
 
 In 1980 waren computers op verschillende plekken gecombineerd om het internet te maken. De manier hoe die computers op het internet communiceren heet een network protocol. Die zijn er voor mails, het delen van files en zelfs voor het besturen van computers met malware. 
 
@@ -52,7 +53,8 @@ HTML staat voor HYPER TEXT MARKUP LANGUAGE
 Een <script> tag kan je een src geven om een javascript file aan te roepen
 
 Sandboxing is het isoleren van een programma tot de locatie waar het op gemaakt is. Een website kan bijvoorbeeld niet bij je bestanden.
-Hoofdstuk 14
+
+**### Hoofdstuk 14**
 
 
 De DOM root is document.documentElement.
