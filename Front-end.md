@@ -54,7 +54,7 @@ Een <script> tag kan je een src geven om een javascript file aan te roepen
 
 Sandboxing is het isoleren van een programma tot de locatie waar het op gemaakt is. Een website kan bijvoorbeeld niet bij je bestanden.
 
-###**Hoofdstuk 14**
+### **Hoofdstuk 14**
 
 
 De DOM root is document.documentElement.
