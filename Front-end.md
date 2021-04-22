@@ -91,11 +91,4 @@ De methoden getAttribute en setAttribute zorgen ervoor dat je attributen kan toe
 
 Het is ook mogelijk om stijl aan te passen. Om dit te kunnen doen moet je een regel zoals deze gebruiken: element.style.color = "magenta";
 
-
-
-
-
-
-
-
-
+Codepen link: https://codepen.io/brellor/pen/RwKYJpz
