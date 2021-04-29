@@ -9,7 +9,7 @@
 # Configuration
 
 * Version Control
-* Text Editor
+* [Text Editor](https://github.com/Rellor/project-tech/wiki/Text-Editor)
 * Command Line
 * Coding standards
 * Linters
