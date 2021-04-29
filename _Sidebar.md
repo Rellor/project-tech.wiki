@@ -29,4 +29,4 @@
 
 * Feedback
 * Progress
-* Resources
+* [Resources](https://github.com/Rellor/project-tech/wiki/Resources)
