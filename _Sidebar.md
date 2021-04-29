@@ -1,9 +1,32 @@
 # Concept
 
+Ideas & Concept
+Job stories
+Requirements
+Interface
+Design & Styling
+
 # Configuration
+
+Version Control
+Text Editor
+Command Line
+Coding standards
+Linters
+Deployment
 
 # Server-side
 
+Templating engine
+Database structure
+
 # Client-side
 
+Javascript concepts
+Component
+
 # Meta
+
+Feedback
+Progress
+Resources
