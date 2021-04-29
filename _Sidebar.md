@@ -1,7 +1,7 @@
 # Concept
 
 Ideas & Concept
-Job stories
+[Job stories](https://github.com/Rellor/project-tech/wiki/Job-stories)
 Requirements
 Interface
 Design & Styling
