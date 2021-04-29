@@ -30,3 +30,4 @@
 * Feedback
 * Progress
 * [Resources](https://github.com/Rellor/project-tech/wiki/Resources)
+* Reading notes
