@@ -1,3 +1,53 @@
+## Text editors
+***
+### [Atom](https://atom.io/)
+
+Atom is een code editor waar je zelf een hoop aan kan passen. Is er iets dat je mist? Codeer het er gewoon bij! Je kan ook natuurlijk kijken naar de plugins die andere developers hebben gemaakt als je zelf niet iets wil of kan maken. Benieuwd of Atom iets voor jou is? Hieronder staat een lijst van punten die Atom speciaal maakt.
+
+* Navigatie tussen bestanden/mappen is erg snel en duidelijk
+* Grote community die allemaal packages maken
+* De kans om alles aan te passen aan je editor
+* De optie om gezamelijk aan code te werken
+* Samenwerking met Github
+***
+
+### [Visual Studio Code](https://code.visualstudio.com/)
+
+Visual Studio Code is een van de meest gebruikte code editors. Hierdoor zijn er net als bij Atom super veel plugins en odersteuning. Benieuwd of Visual Studio Codeiets voor jou is? Hieronder staat een lijst van punten die Visual Studio Code speciaal maakt.
+
+
+* Er is een github implementatie in de editor
+* Ook zit er automatisch een debugger in de editor
+* Cross platform werken
+* Meteen bruikbaar met bijna elke code taal
+
+***
+
+
+### [Sublime Text](https://www.sublimetext.com/)
+
+Sublime text is net als VSC een veel gebruikte code editor. Dit is de enige editor die niet helemaal gratis hoeft te zijn. Het is mogelijk voor sublime om oneindig een trial versie te gebruiken zodat je niet iets hoeft te betalen. Benieuwd of Sublime text voor jou is? Hieronder staat een lijst van punten die Sublime text speciaal maakt.
+
+
+* Sublime text geeft een hoop om user experience en dat zal je ook merken
+* Er zijn veel aanpassingen die je kan doen aan je editor
+* Sublime heeft erg goede shortcuts in de editor zitten
+
+***
+
+### [Codeshare.io](https://codeshare.io/)
+
+Deze editor is een beetje anders dan de andere. Dit is er een op basis van de browser. Ook is het niet handig om een heel project te maken in Codeshare.io. Waar het wel echt top voor is is het delen en laten zien van code. Het lijkt me ideaal bij interviews of voor docenten bij een live code voorbeeld. Een paar functies die je kan gebruiken zijn:
+
+* Er is geen login nodig
+* Video bellen ook mogelijk
+* Iedereen kan meedoen met de code
+* Ook de optie om alleen te kunnen laten kijken
+
+***
+
+[Bron](https://www.elegantthemes.com/blog/resources/best-code-editors)
+
 ## Text editor theme's
 
 Ik gebruik zelf de text editor Atom (https://atom.io/) en ben er erg tevreden mee. Binnen deze editor heb je erg veel dingen die je zelf kan aanpassen en ook thema's.
@@ -36,4 +86,3 @@ Dit is een volledige tab binnen settings. Het is een aanrader om daar eventjes e
 #### Packages/updates/install
 
 Atom heeft een hoop plugin's die je kan downloaden van andere developers. Eerst kan je Bij de install tab zoeken naar de benodigde add-ons en die instaleren op je Atom. Daarna kan je ze verwijderen/updaten bij de Packages tab. Binnen de Packages tab is het ook mogelijk om plugins bij naam op te zoeken en specefieke instellingen aan te passen per plugin. Bij de Updates tab zie je een overzicht van alle dingen binnen Atom die geupdate kunnen worden.
-
