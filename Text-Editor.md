@@ -96,3 +96,18 @@ Dit is een volledige tab binnen settings. Het is een aanrader om daar eventjes e
 #### Packages/updates/install
 
 Atom heeft een hoop plugin's die je kan downloaden van andere developers. Eerst kan je Bij de install tab zoeken naar de benodigde add-ons en die instaleren op je Atom. Daarna kan je ze verwijderen/updaten bij de Packages tab. Binnen de Packages tab is het ook mogelijk om plugins bij naam op te zoeken en specefieke instellingen aan te passen per plugin. Bij de Updates tab zie je een overzicht van alle dingen binnen Atom die geupdate kunnen worden.
+
+## Text Editors Extensions
+
+Binnen Atom is het mogelijk om zelf plugin's te maken. Als je dat niet wil doen is er ook altijd de marketplace! Deze marketplace zit vol met de plugins die andere developers hebben gemaakt. Daarnaast zijn er ook nog een aantal plugins die automatisch bij een Atom installatie komen. Momenteel zijn dat er 81. Om een plugin te installeren kan je binnen atom naar `settings > install` gaan. De geinstalleerde plugins zijn dat te vinden onder `settings > packages`
+
+In de lijst hieronder komen alle packages te staan die ik gebruik. Ik zal ze precies zo opschrijven zoals ze in atom staan zodat je ze eventueel zelf ook kan installeren.
+
+* Quick-JavaScript
+* autocomplete-java
+* html-tag-auto-complete
+* linter
+* platformio-ide-terminal
+
+Binnen elke plugin heb je ook verschillende instellingen om te zorgen dat alles is hoe je het wil.
+
