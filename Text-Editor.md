@@ -33,7 +33,7 @@ Deze setting is best vanzelfsprekend en super handig als je de tekst van Atom ne
 
 Dit is een volledige tab binnen settings. Het is een aanrader om daar eventjes een kijkje te nemen.
 
-### Packages/updates/install
+#### Packages/updates/install
 
 Atom heeft een hoop plugin's die je kan downloaden van andere developers. Eerst kan je Bij de install tab zoeken naar de benodigde add-ons en die instaleren op je Atom. Daarna kan je ze verwijderen/updaten bij de Packages tab. Binnen de Packages tab is het ook mogelijk om plugins bij naam op te zoeken en specefieke instellingen aan te passen per plugin. Bij de Updates tab zie je een overzicht van alle dingen binnen Atom die geupdate kunnen worden.
 
