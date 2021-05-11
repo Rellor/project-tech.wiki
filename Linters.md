@@ -1,1 +1,1 @@
-Linters
+Voor mijn project heb ik gekozen voor de linter ESlint.https://www.youtube.com/watch?v=r6jYt1qxmao
