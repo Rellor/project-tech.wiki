@@ -34,3 +34,5 @@ Wil je meer commands weten? Dan kan je kijken bij deze bronnen:
 
 
 Een aparte tip die ik kan geven is het aanzetten van copy en paste. Dit is in bash `ctrl-shift-c` of `ctrl-shift-v` Deze opties kan je aanzetten door met je rechtermuisknop op de toolbar bovenin te klikken en dan `> properties > Quick edit mode` aan te zetten.
+
+[Copy paste bron](https://stackoverflow.com/questions/38832230/copy-paste-in-bash-on-ubuntu-on-windows)
