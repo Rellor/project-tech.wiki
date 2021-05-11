@@ -22,7 +22,10 @@ Command Line kan soms lastig en verwarrend zijn. Daarom presenteer ik hier:
 
 `-a` laat alles zien (ook hidden files)
 
-Wil je meer commands weten? dan kan je ze bij deze [bron](https://cheatography.com/davechild/cheat-sheets/linux-command-line/) allemaal zien!
+Wil je meer commands weten? Dan kan je kijken bij deze bronnen: 
+[bron1](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
+[bron2](https://www.educative.io/blog/bash-shell-command-cheat-sheet)
+
 
 Een aparte tip die ik kan geven is het aanzetten van copy en paste. Dit is in bash `ctrl-shift-c` of `ctrl-shift-v` Deze opties kan je aanzetten door met je rechtermuisknop op de toolbar bovenin te klikken en dan `> properties > Quick edit mode` aan te zetten.
 
