@@ -8,7 +8,7 @@
 
 # Configuration
 
-* Version Control
+* [Version Control](https://github.com/Rellor/project-tech/wiki/Version-Control)
 * [Text Editor](https://github.com/Rellor/project-tech/wiki/Text-Editor)
 * [Command Line](https://github.com/Rellor/project-tech/wiki/Command-Line)
 * [Coding standards](https://github.com/Rellor/project-tech/wiki/Coding-standards)
