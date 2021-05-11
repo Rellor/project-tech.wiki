@@ -33,11 +33,3 @@ Verdere informatie is te vinden op https://mustache.github.io/
 ## EJS
 
 ## Pug
-
-Mustache is te installeren via npm
-`$ npm install mustache --save`
-
-
-## EJS
-
-## Pug
