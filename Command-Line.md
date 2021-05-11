@@ -4,27 +4,33 @@ Command Line kan soms lastig en verwarrend zijn. Daarom presenteer ik hier:
 
 ## Basics:
 
-`cd` navigeren naar een andere directory. 
+`cd` Navigeren naar een andere directory. 
 
-`cd ..` omhoog navigeren in een directory (dus van `c:/map` naar `c:/`)
+`cd ..` Omhoog navigeren in een directory (dus van `c:/map` naar `c:/`)
 
 `pwd` Zien in welke directory je momenteel ziet.
 
 `mkdir` Het aanmaken van een nieuwe directory
 
-`ls` laat een lijst zien van de files
+`ls` Laat een lijst zien van de files
+
+`touch` Om een nieuwe file te maken
+
+`mv` Kan je gebruiken om een directory te verplaatsen of een andere naam te geven
+
+`clear` Maak je terminal leeg
 
 ## Server:
 
-`ctrl-c` stopt een command (dit gebruik ik als ik de server stop moet zetten binnen het terminal bijvoorbeeld)
+`ctrl-c` Stopt een command (dit gebruik ik als ik de server stop moet zetten binnen het terminal bijvoorbeeld)
 
 ## Opties:
 
-`-a` laat alles zien (ook hidden files)
+`-a` Laat alles zien (ook hidden files)
 
 Wil je meer commands weten? Dan kan je kijken bij deze bronnen: 
-[bron1](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
-[bron2](https://www.educative.io/blog/bash-shell-command-cheat-sheet)
+* [bron1](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
+* [bron2](https://www.educative.io/blog/bash-shell-command-cheat-sheet)
 
 
 Een aparte tip die ik kan geven is het aanzetten van copy en paste. Dit is in bash `ctrl-shift-c` of `ctrl-shift-v` Deze opties kan je aanzetten door met je rechtermuisknop op de toolbar bovenin te klikken en dan `> properties > Quick edit mode` aan te zetten.
