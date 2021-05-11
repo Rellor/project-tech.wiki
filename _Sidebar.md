@@ -2,9 +2,9 @@
 
 * [Ideas & Concept](https://github.com/Rellor/project-tech/wiki/Ideas-&-Concept)
 * [Job stories](https://github.com/Rellor/project-tech/wiki/Job-stories)
-* Requirements
-* Interface
-* Design & Styling
+* Requirements[Requirements](https://github.com/Rellor/project-tech/wiki/Requirements)
+* Interface[Interface](https://github.com/Rellor/project-tech/wiki/Interface)
+* Design & Styling[Job stories](https://github.com/Rellor/project-tech/wiki/Job-stories)
 
 # Configuration
 
