@@ -1,16 +1,5 @@
-Hier komen al mijn bevindingen over het concept die ik ga uitwerken!
+De dark souls PvP matcher gaat ervoor zorgen dat jij als speler nooit meer zonder een match zit!
 
-Eerst, wat zijn nou eigenlijk mijn ideeën?
-Ik heb er momenteel 3
+Tijdens het gebruik van de app ga je zoeken naar de ideale tegenstander. Eerst maak je een account aan en stel je je eigen gear in. Wanneer dat is gebeurt kan je meteen gaan zoeken naar je tegenstander. Ook kan je filteren zodat je het op kan nemen tegen de speler die jij wilt. Het is namelijk mogelijk om te filteren op level en op de gear die gebruikt word. Heb jij een match gevonden? Dan kunnen jullie samen bepalen op welke plek en op welke tijd. Als het gevecht is afgelopen en alles is goed gegaan geef je je tegenstander een upvote. Heeft je tegenstander gelogen of is het een hacker? Dan geef je je tegenstander een downvote zodat andere gebruikers dit ook weten.
 
-1. Music matcher
-2. Destiny fireteam finder
-3. Dark souls pvp matcher
-
-Ik ga voor de **Dark souls PvP matcher**
-
-Voor welke doelgroep zal deze app zijn?
-
-**Gebruikers:** Casual gebruikers tussen de 18 - 30 jaar
-**Stijl:** Straks en makkelijk op het oog.
-**Interacties:** matchen, filteren/vergelijken, praten en vote system
+Doelgroep: Gamers tussen de 16 en 30 jaar.
