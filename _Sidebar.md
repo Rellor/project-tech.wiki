@@ -31,3 +31,4 @@
 * [Progress](https://github.com/Rellor/project-tech/wiki/Progress)
 * [Resources](https://github.com/Rellor/project-tech/wiki/Resources)
 * [Reading notes](https://github.com/Rellor/project-tech/wiki/Reading-notes)
+* [Begrippen](https://github.com/Rellor/project-tech/wiki/Reading-notes)
