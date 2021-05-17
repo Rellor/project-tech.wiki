@@ -32,7 +32,9 @@ Scope is de locatie waar een variabele kan bestaan. Een variable kan niet gebrui
 
 Er zijn een paar verschillende scopes:
 
-Global variables: Dit zijn de variabelen die gebruikt worden door het hele programma. Deze staan dus buiten functies
+### Global variables
+
+Dit zijn de variabelen die gebruikt worden door het hele programma. Deze staan dus buiten functies
 
 ```javascript
 const name = 'Bas';
@@ -42,7 +44,9 @@ function showName() {
 } 
 ```
 
-Local variables: Dit zijn variabelen binnen een functie.
+### Local variables
+ 
+Dit zijn variabelen binnen een functie.
 
 ```javascript
 function showName() {
@@ -51,7 +55,7 @@ function showName() {
 } 
 ```
 
-## Scope chain
+### Scope chain
 
 De Scope chain laat zien hoeveel waarde een variable heeft. Zonder deze chain zou Javascript niet kunnen zien welke variable er gebruikt moet worden als er meerdere gedefinieerd zijn.
 
@@ -76,3 +80,65 @@ https://stackoverflow.com/questions/1484143/scope-chain-in-javascript#:~:text=Sc
 
 # Context
 
+Als je het over context hebt kom je al gauw `this` tegen. `this` heeft een waarde die gekoppeld is aan waar het mee is aangeroepen. Als je this globaal zet al het ook globaal dingen pakken dus bijvoorbeeld in de hele window. Als je `this` aan een object koppelt zal het alles pakken binnen het objext.
+
+Omdat we bij Progressive Enhancement ook al bezig zijn geweest met taarten zal ik hiervoor ook een taart voorbeeld geven. Je hebt een hele taart het verschillende lagen. Je vraagt aan je beste vriend welke taart hij zou willen en hij wijst naar de taart en zegt "die wil ik." Dan is het lastig om te snappen welk stuk hij bedoelt. Maar als je specefiek vraagt Welke laag hij wil zou hij duidelijker zijn antwoord kunnen geven.
+
+Een goed voorbeeld van het gebruik van this is:
+
+```javascript
+var voorbeeld = {
+  nummer: 1,
+  func: function() {
+    return this.nummer;
+  },
+};
+
+console.log(voorbeeld.func());
+// uitkomst: 1
+```
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
+https://www.w3schools.com/js/js_this.asp
+
+# Closure
+
+Javascript variabelen behoren tot de lokale en globale scope. Je kan met closures een globale scope lokaal maken. Dit is dus super handig als je een globaal staande variabele wil gebruiken binnen verschillende functies. 
+
+Een voorbeeld die is gegeven door MDN Web docs gaat zo:
+
+```javascript
+function init() {
+  var name = 'Mozilla'; // Name is een lokale variabele gemaakt door init
+  function displayName() { // displayName() is een closure (binnenste functie)
+    alert(name); // De variabele die gemaakt is in de parent functie
+  }
+  displayName();
+}
+init();
+```
+Hier is dus de functie `displayName()` een closure.
+
+https://www.w3schools.com/js/js_function_closures.asp
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+# Hoisting
+
+Kort samengevat is hoisting Javascripts standaard gedrag om ervoor te zorgen dat alle declarations naar ge bovenkant gaan van de scope waar ze in horen.
+
+Dit is een voorbeeld die w3schools geeft voor Hoisting:
+
+```javascript
+x = 5; // zet de value 5 op x
+
+elem = document.getElementById("demo"); // Zoek een element
+elem.innerHTML = x;                     // Laat x zien in het element
+
+var x; // Verklaar x
+```
+
+De keywords `let` en `const` worden door middel van hoisting naar het top van het codeblok gebracht maar nog niet aangeroepen. Het codeblok is zich dus bewust van de variabele maar doet er niks mee totdat het is verklaard. Als je `let` gebruikt voordat het is verklaard krijg je een `ReferenceError`en als je een `const` gebruikt voordat het verklaard is is het een syntax error en zal de code niet werken. Daarom is het het beste als je variabelen verklaard voordat ze aangeroepen worden.
+
+https://www.w3schools.com/js/js_hoisting.asp
