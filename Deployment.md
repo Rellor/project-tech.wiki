@@ -1,1 +1,1 @@
-Deployment
+Voor de deployment van je app kan ik Heroku aanraden
