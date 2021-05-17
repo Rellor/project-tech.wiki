@@ -4,11 +4,14 @@ Progressive Enhancement is een strategie op webdesign die de nadruk legt op de c
 
 Een mooi voorbeeld voor Progressive Enhancement zou een taart kunnen zijn. Je hebt de taartbasis (HTML), de versiering (CSS) en het kaarsje op de taart (Javascript) Je zorgt ervoor dat de taart gewoon te eten is als het alleen de basis is. Dit doe je dus ook met een webpagina. Je zorgt ervoor dat de webpagina ook gewoon te gebruiken is zonder CSS of Javascript. Of met HTML en CSS en zonder javascript. En uiteindelijk met alles bij elkaar.
 
+Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine.<br>
 https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
+freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. <br>
 https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 
-https://en.wikipedia.org/wiki/Progressive_enhancement#:~:text=Progressive%20enhancement%20is%20a%20strategy,Internet%20connection%20of%20the%20user.
+Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia <br>
+https://en.wikipedia.org/wiki/Progressive_enhancement#:%7E:text=Progressive%20enhancement%20is%20a%20strategy,Internet%20connection%20of%20the%20user.
 
 ## Hoe pas je Progressive Enhancement toe?
 
@@ -72,11 +75,14 @@ function een() {
 een();
 ```
 
-https://www.tutorialspoint.com/cprogramming/c_scope_rules.htm#:~:text=A%20scope%20in%20any%20programming,which%20is%20called%20local%20variables.
+C - Scope Rules - Tutorialspoint. (z.d.). Tutorialspoint. Geraadpleegd op 17 mei 2021, van <br>
+https://www.tutorialspoint.com/cprogramming/c_scope_rules.htm#:%7E:text=A%20scope%20in%20any%20programming,which%20is%20called%20local%20variables.
 
+Scope. (z.d.). Codecademy. Geraadpleegd op 17 mei 2021, van <br>
 https://www.codecademy.com/learn/introduction-to-javascript/modules/learn-javascript-scope
 
-https://stackoverflow.com/questions/1484143/scope-chain-in-javascript#:~:text=Scope%20chain%20in%20javascript%20is,browser%20(%20global%20in%20NodeJS%20).&text=The%20scope%20chain%20can%20be,at%20where%20functions%20are%20defined.
+Scope Chain in Javascript. (2009, 27 september). Stack Overflow. <br>
+https://stackoverflow.com/questions/1484143/scope-chain-in-javascript#:%7E:text=Scope%20chain%20in%20javascript%20is,browser%20(%20global%20in%20NodeJS%20).&text=The%20scope%20chain%20can%20be,at%20where%20functions%20are%20defined.
 
 # Context
 
@@ -98,8 +104,10 @@ console.log(voorbeeld.func());
 // uitkomst: 1
 ```
 
+this - JavaScript | MDN. (2021, 5 mei). Developer Mozilla. <br>
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
 
+JavaScript this. (z.d.). W3schools. Geraadpleegd op 17 mei 2021, van <br>
 https://www.w3schools.com/js/js_this.asp
 
 # Closure
@@ -120,8 +128,10 @@ init();
 ```
 Hier is dus de functie `displayName()` een closure.
 
+JavaScript Function Closures. (z.d.). W3schools. Geraadpleegd op 17 mei 2021, van <br>
 https://www.w3schools.com/js/js_function_closures.asp
 
+Closures - JavaScript | MDN. (2021, 27 april). Developer Mozilla. <br>
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
 # Hoisting
@@ -141,4 +151,5 @@ var x; // Verklaar x
 
 De keywords `let` en `const` worden door middel van hoisting naar het top van het codeblok gebracht maar nog niet aangeroepen. Het codeblok is zich dus bewust van de variabele maar doet er niks mee totdat het is verklaard. Als je `let` gebruikt voordat het is verklaard krijg je een `ReferenceError`en als je een `const` gebruikt voordat het verklaard is is het een syntax error en zal de code niet werken. Daarom is het het beste als je variabelen verklaard voordat ze aangeroepen worden.
 
+JavaScript Hoisting. (z.d.). W3schools. Geraadpleegd op 17 mei 2021, van <br>
 https://www.w3schools.com/js/js_hoisting.asp
