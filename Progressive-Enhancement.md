@@ -25,3 +25,54 @@ https://en.wikipedia.org/wiki/Progressive_enhancement#:~:text=Progressive%20enha
 * Als er functies komen die alleen werken met javascript zal ik dit vertellen in de README van het project. Dit valt ook onder het begrip graceful degradation (Het vertellen aan gebruikers welke functies er niet ondersteund worden door bepaalde browsers)
 
 * Bij het gebruiken van images zal ik in de alt een duidelijke beschrijving geven zodat de gebruiker zonder foto ook weet wat er te zien was. 
+
+# Scope
+
+Scope is de locatie waar een variabele kan bestaan. Een variable kan niet gebruikt worden buiten de scope waar die in staat.
+
+Er zijn een paar verschillende scopes:
+
+Global variables: Dit zijn de variabelen die gebruikt worden door het hele programma. Deze staan dus buiten functies
+
+```javascript
+const name = 'Bas';
+ 
+function showName() {
+  console.log(name);
+} 
+```
+
+Local variables: Dit zijn variabelen binnen een functie.
+
+```javascript
+function showName() {
+  const name = 'Bas';
+  console.log(name);
+} 
+```
+
+## Scope chain
+
+De Scope chain laat zien hoeveel waarde een variable heeft. Zonder deze chain zou Javascript niet kunnen zien welke variable er gebruikt moet worden als er meerdere gedefinieerd zijn.
+
+```javascript
+function een() {
+    twee();
+    function twee() { // Deze functie heeft geen toegang tot functie drie
+        drie();
+        function drie() { // Deze functie heeft toegang tot alle variablen
+                // voer iets uit
+        }
+    }   
+}
+een();
+```
+
+https://www.tutorialspoint.com/cprogramming/c_scope_rules.htm#:~:text=A%20scope%20in%20any%20programming,which%20is%20called%20local%20variables.
+
+https://www.codecademy.com/learn/introduction-to-javascript/modules/learn-javascript-scope
+
+https://stackoverflow.com/questions/1484143/scope-chain-in-javascript#:~:text=Scope%20chain%20in%20javascript%20is,browser%20(%20global%20in%20NodeJS%20).&text=The%20scope%20chain%20can%20be,at%20where%20functions%20are%20defined.
+
+# Context
+
