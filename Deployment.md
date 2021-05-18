@@ -12,10 +12,10 @@ Als je klaar bent is de kans groot dat je app nog niet werkt. Dit kwam bij mij d
 
 Naast Heroku zijn er nog een aantal andere plekken waar je je app kan deployen. Het verschil tussen Heroku en de apps hieronder is dat Heroku wel wat gelimiteerd is maar voor altijd gratis werkt. De apps hieronder hebben een gratis plan die tijdelijk loopt.
 
-[Digital Ocean](https://www.digitalocean.com/)
-[AWS](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/billing-free-tier.html)
-[Google Cloud](https://cloud.google.com/free/docs/gcp-free-tier)
-[Microsoft Azure](https://azure.microsoft.com/en-us/pricing/details/app-service/windows/)
+[Digital Ocean](https://www.digitalocean.com/) <br>
+[AWS](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/billing-free-tier.html) <br>
+[Google Cloud](https://cloud.google.com/free/docs/gcp-free-tier) <br>
+[Microsoft Azure](https://azure.microsoft.com/en-us/pricing/details/app-service/windows/) 
 
 Express Tutorial Part 7: Deploying to production - Learn web development | MDN. (2021, 3 mei). MDN. <br>
 https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/deployment
