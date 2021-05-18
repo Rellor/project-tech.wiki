@@ -1,5 +1,3 @@
-# Interface
-
 Voor de interface heb ik geprobeerd mijn app een verlenging te maken van Dark souls. Ik wou er dus voor zorgen dat de interface heel erg hetzelfde is als die van het spel. Hieronder zie je een screenshot van mijn eerste interface lay-out. Hier mis je nog een duidelijke uitwerking van mijn hoofdfunctie. Het login scherm.
 
 ### Screenshot 1e interface
