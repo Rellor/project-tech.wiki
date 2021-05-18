@@ -1,1 +1,1 @@
-Voor de deployment van je app kan ik Heroku aanraden
+Als je je app online wil zetten moet je een pro
