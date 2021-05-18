@@ -15,3 +15,7 @@ Ik heb het font gehaald van de website: https://www.dafont.com/optimusprinceps.f
 #1E1F1C: Achtergrond pop-up  <br>
 
 #AF623B: Achtergrond geselecteerd
+
+## Moodboard
+
+![Moodboard](https://github.com/Rellor/project-tech/blob/main/static/img/githubimg/Moodboard.png)
