@@ -28,6 +28,4 @@
 # Meta
 
 * [Feedback](https://github.com/Rellor/project-tech/wiki/Feedback)
-* [Progress](https://github.com/Rellor/project-tech/wiki/Progress)
-* [Resources](https://github.com/Rellor/project-tech/wiki/Resources)
 * [Reading notes](https://github.com/Rellor/project-tech/wiki/Reading-notes)
