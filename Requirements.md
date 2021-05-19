@@ -8,7 +8,7 @@ Uit de jobstory's heb ik een aantal requirements kunnen halen. Dit zijn:
 - Als je gematcht bent moet je kunnen afspreken waar je elkaar ontmoet.
 - Wanneer iemand een hacker is of niet eerlijk speelt moet je dit kunnen laten zien door een vote systeem.
 
-Uit deze lijst heb ik twee requirements gekozen. Deze horen bij elkaar en zullen ervoor zorgen dat ik teminste Read en Update in mijn project kan verwerken. De requirements die ik heb gekozen zijn:
+Uit deze lijst heb ik twee requirements gekozen. Deze horen bij elkaar en zullen ervoor zorgen dat ik tenminste Read en Update in mijn project kan verwerken. De requirements die ik heb gekozen zijn:
 
 - Een login/registratie systeem.
 - Het hebben van een account overzicht waar je je gebruiker aan kan passen.
