@@ -7,13 +7,13 @@ Atom is een code editor waar je zelf een hoop aan kan passen. Is er iets dat je 
 * Navigatie tussen bestanden/mappen is erg snel en duidelijk
 * Grote community die allemaal packages maken
 * De kans om alles aan te passen aan je editor
-* De optie om gezamelijk aan code te werken
+* De optie om gezamenlijk aan code te werken
 * Samenwerking met Github
 ***
 
 ### [Visual Studio Code](https://code.visualstudio.com/)
 
-Visual Studio Code is een van de meest gebruikte code editors. Hierdoor zijn er net als bij Atom super veel plugins en odersteuning. Benieuwd of Visual Studio Codeiets voor jou is? Hieronder staat een lijst van punten die Visual Studio Code speciaal maakt.
+Visual Studio Code is een van de meest gebruikte code editors. Hierdoor zijn er net als bij Atom super veel plugins en ondersteuning. Benieuwd of Visual Studio Code iets voor jou is? Hieronder staat een lijst van punten die Visual Studio Code speciaal maakt.
 
 
 * Er is een github implementatie in de editor
