@@ -9,6 +9,6 @@ Deze linter heeft de meeste configuratie opties van de opties. Ook ondersteunt d
 
 Voor mijn project heb ik gekozen voor de linter ESlint. Het installeren van deze linter was iets wat lastig voor discord. Gelukkig had ik deze video gevonden die de installatie voor mij uit kon leggen.
 
-* https://www.youtube.com/watch?v=r6jYt1qxmao
+* Seth Henderson. (2018, 9 december). Installing ESLint In Atom for JavaScript. YouTube.  <br> https://www.youtube.com/watch?v=r6jYt1qxmao
 
-[Bron](https://gomakethings.com/javascript-linters/)
+JavaScript Linters. (2018, 28 september). Go Make Things. <br> https://gomakethings.com/javascript-linters/
