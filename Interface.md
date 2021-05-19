@@ -4,7 +4,7 @@ Voor de interface heb ik geprobeerd mijn app een verlenging te maken van Dark so
 
 ![overzicht interdface](https://github.com/Rellor/project-tech/blob/main/static/img/githubimg/Overzicht%20schermen.png)
 
-Na dit ontwerp ben ik verder gaan werken aan mijn 2e ontwerp. In dit ontwerp heb ik mij gefocussed erop dat de gebruiker een account wil/moet hebben en die dan ook wil zien en aanpassen.
+Na dit ontwerp ben ik verder gaan werken aan mijn 2e ontwerp. In dit ontwerp heb ik mij gefocust erop dat de gebruiker een account wil/moet hebben en die dan ook wil zien en aanpassen.
 
 ### Screenshots 2e interface
 
