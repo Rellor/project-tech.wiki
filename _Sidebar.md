@@ -27,5 +27,4 @@
 
 # Meta
 
-* [Feedback](https://github.com/Rellor/project-tech/wiki/Feedback)
 * [Reading notes](https://github.com/Rellor/project-tech/wiki/Reading-notes)
