@@ -5,7 +5,7 @@ Deze template engine noemt zichzelf "logic-less" Dat houd in dat er geen if of e
 
 Een file bij Mustache ziet er zo uit:
 
-```
+```javascript
 -Data
 $ cat data.yml
 ---
@@ -31,5 +31,17 @@ Mustache is te installeren via npm
 Verdere informatie is te vinden op https://mustache.github.io/
 
 ## EJS
+EJS is een templateing engine die ervoor zorgt dat je gemakkelijk met javascript kan werken. Het is fijn om mee te werken en ik kan het aanraden. Dit is namelijk ook meteen de engine die ik gebruik voor mijn project.
 
-## Pug
+De installatie via npm gaat als volgd `$ npm install ejs`
+
+Een voorbeeld die gegeven is van EJS is
+```javascript
+<% if (user) { %>
+  <h2><%= user.name %></h2>
+<% } %>
+```
+
+npm: ejs. (2021, 6 februari). Npm. <br> https://www.npmjs.com/package/ejs
+
+EJS -- Embedded JavaScript templates. (z.d.). EJS. Geraadpleegd op 19 mei 2021, van <br> https://ejs.co/
