@@ -46,7 +46,7 @@ Deze editor is een beetje anders dan de andere. Dit is er een op basis van de br
 
 ***
 
-[Bron](https://www.elegantthemes.com/blog/resources/best-code-editors)
+Keeton, B. J. (2019, 26 februari). The 11 Best Code Editors for 2019 - Elegant Themes Blog. Elegant Themes. <br> https://www.elegantthemes.com/blog/resources/best-code-editors
 
 ## Text editor theme's
 
