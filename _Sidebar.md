@@ -23,4 +23,7 @@
 # Client-side
 
 * [core JavaScript concepts](https://github.com/Rellor/project-tech/wiki/core-JavaScript-concepts)
+
+# Meta
+
 * [Reading notes](https://github.com/Rellor/project-tech/wiki/Reading-notes)
